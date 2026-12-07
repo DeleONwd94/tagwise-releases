@@ -73,6 +73,10 @@ Confira a prévia das pastas antes de confirmar.
 - O reconhecimento pelo AcoustID é opcional e envia a impressão digital do áudio, não a música.
 - Chaves de acesso e histórico ficam guardados apenas no seu computador.
 
+## Eficiência em uso real
+
+O [relatório de eficiência](docs/RELATORIO_EFICIENCIA.md) mostra os números de 13 dias de uso numa biblioteca real de 27 mil músicas em NAS: quanto foi identificado, quanto precisou de correção manual, os erros encontrados e o que ainda dá para melhorar.
+
 ## Limitações conhecidas
 
 - Músicas regionais, inéditas ou pouco divulgadas podem não existir nas fontes online.

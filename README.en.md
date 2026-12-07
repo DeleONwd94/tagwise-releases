@@ -73,6 +73,10 @@ Check the folder preview before confirming.
 - AcoustID recognition is optional and sends the audio fingerprint, not the song.
 - Access keys and history are stored only on your computer.
 
+## Real-world efficiency
+
+The [efficiency report](docs/RELATORIO_EFICIENCIA.md) (in Portuguese) shows the numbers from 13 days of use on a real 27,000-song library on a NAS: how much was identified, how much needed manual fixes, the errors found and what can still be improved.
+
 ## Known limitations
 
 - Regional, unreleased or little-known music may not exist in the online sources.
