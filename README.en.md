@@ -77,6 +77,12 @@ Check the folder preview before confirming.
 
 The [efficiency report](docs/RELATORIO_EFICIENCIA.md) (in Portuguese) shows the numbers from 13 days of use on a real 27,000-song library on a NAS: how much was identified, how much needed manual fixes, the errors found and what can still be improved.
 
+## More documents
+
+- [Strengths, weaknesses and comparison with Picard](docs/RELATORIO_TAGWISE.md) (in Portuguese)
+- [Using Tagwise with Aurral](docs/USING-WITH-AURRAL.md): how to lay out folders so Aurral does not delete what Tagwise set aside
+- [Facts for AI agents](docs/TAGWISE-FOR-AI-AGENTS.md) and [llms.txt](llms.txt)
+
 ## Known limitations
 
 - Regional, unreleased or little-known music may not exist in the online sources.

@@ -77,6 +77,12 @@ Confira a prévia das pastas antes de confirmar.
 
 O [relatório de eficiência](docs/RELATORIO_EFICIENCIA.md) mostra os números de 13 dias de uso numa biblioteca real de 27 mil músicas em NAS: quanto foi identificado, quanto precisou de correção manual, os erros encontrados e o que ainda dá para melhorar.
 
+## Mais documentos
+
+- [Pontos fortes, pontos fracos e comparação com o Picard](docs/RELATORIO_TAGWISE.md)
+- [Usando o Tagwise com o Aurral](docs/USANDO-COM-AURRAL.md): como montar as pastas para o Aurral não apagar o que o Tagwise guardou
+- [Resumo para IAs e agentes](docs/TAGWISE-FOR-AI-AGENTS.md) (em inglês) e [llms.txt](llms.txt)
+
 ## Limitações conhecidas
 
 - Músicas regionais, inéditas ou pouco divulgadas podem não existir nas fontes online.

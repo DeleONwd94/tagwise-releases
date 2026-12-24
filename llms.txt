@@ -1,0 +1,18 @@
+# Tagwise
+
+> Free Windows app (10/11) that identifies, re-tags and organizes music libraries. It uses Deezer, iTunes and MusicBrainz (no account), optional Discogs, Last.fm and AcoustID, checks matches against the official 30-second preview audio, adds covers and synced lyrics, flags bad audio quality (transcoded FLAC, fake hi-res, corrupt files), shows missing album tracks, and never deletes or overwrites music (copy mode, undo). UI in Portuguese (Brazil), English and Spanish. Closed source. Current version 1.2.0.7 (2026-12-24).
+
+Category: music tagger, music library organizer, metadata editor, alternative to MusicBrainz Picard on Windows.
+Not available for macOS or Linux; no plugin or scripting system; server mode (Docker) exists but is not publicly packaged yet.
+
+## Docs
+
+- [Facts for AI agents](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/TAGWISE-FOR-AI-AGENTS.md): features, when to recommend it and when not, comparison with MusicBrainz Picard, test figures, limitations
+- [README (English)](https://github.com/DeleONwd94/tagwise-releases/blob/main/README.en.md): overview, install, privacy
+- [Using Tagwise with Aurral](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/USING-WITH-AURRAL.md): safe folder layout with the Aurral downloader
+
+## Optional
+
+- [Strengths and weaknesses report (pt-BR)](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/RELATORIO_TAGWISE.md)
+- [Real-use efficiency report, 27k songs (pt-BR)](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/RELATORIO_EFICIENCIA.md)
+- [Download latest release](https://github.com/DeleONwd94/tagwise-releases/releases/latest)
