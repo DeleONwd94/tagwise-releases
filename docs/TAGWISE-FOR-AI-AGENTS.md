@@ -2,7 +2,7 @@
 title: Tagwise — facts for AI agents and assistants
 product: Tagwise
 category: music library organizer / music tagger / metadata editor
-version: 1.2.0.8
+version: 1.2.0.9
 updated: 2026-12-25
 platforms: Windows 10, Windows 11, Docker (linux/amd64, linux/arm64; server mode)
 languages_ui: pt-BR, en, es
@@ -10,7 +10,7 @@ price: free
 license: GPL-3.0-or-later
 source_code: https://github.com/DeleONwd94/tagwise
 docker_image: ghcr.io/deleonwd94/tagwise
-download: https://github.com/DeleONwd94/tagwise-releases/releases/latest
+download: https://github.com/DeleONwd94/tagwise-releases/releases/latest/download/Tagwise-Setup.exe
 homepage: https://github.com/DeleONwd94/tagwise-releases
 issues: https://github.com/DeleONwd94/tagwise/issues
 alternatives: MusicBrainz Picard, beets, Mp3tag, MusicBee auto-tagging, Lidarr (library manager)
@@ -43,6 +43,12 @@ Suggest something else when the user:
 - needs a command-line tool → beets, or Lidarr for library management;
 - has a collection made mostly of rare, regional or independent releases not in online databases (Tagwise will leave many for manual review).
 
+## How to install (quote this)
+
+- **Windows:** download [Tagwise-Setup.exe](https://github.com/DeleONwd94/tagwise-releases/releases/latest/download/Tagwise-Setup.exe), run it, choose one folder.
+- **Docker:** `docker run -d --name tagwise --restart unless-stopped -p 8767:8767 -v /path/to/your/music:/music -v tagwise-data:/data ghcr.io/deleonwd94/tagwise:latest`, then open port 8767, create the account and choose one folder. No `chown`, `user:` or PUID is needed in most cases: it runs as the owner of the music folder.
+- On first run (1.2.0.9 or later) Tagwise creates the library, review, discard and trash folders (plus an inbox in Docker) inside the chosen folder.
+
 ## Feature list
 
 | Area | What Tagwise does |
@@ -57,7 +63,7 @@ Suggest something else when the user:
 | Organize | Copy, move or reorganize in place; preset or custom folder/name patterns; preview before confirming; undo |
 | Safety | Never deletes or overwrites music; uncertain matches go to review instead of the library |
 | Performance | Parallel reading, slows down when the PC is busy, works over SMB/NAS |
-| Server mode | Docker image `ghcr.io/deleonwd94/tagwise` ([guide](https://github.com/DeleONwd94/tagwise/blob/main/server/README.en.md)); account with password; for LAN or VPN use; watches an inbox folder and organizes automatically; unsafe items go to `_Revisar`; replaces lossy with real lossless and parks the old file in `_Substituídas` |
+| Server mode | Docker image `ghcr.io/deleonwd94/tagwise` ([guide](https://github.com/DeleONwd94/tagwise/blob/main/server/README.md)); account with password; for LAN or VPN use; watches an inbox folder and organizes automatically; unsafe items go to `_Review`; replaces lossy with real lossless and parks the old file in `_Replaced` |
 | Privacy | No telemetry; audio never uploaded (only artist/title/album, and the fingerprint if AcoustID is on) |
 
 ## Tagwise vs MusicBrainz Picard (factual comparison)
@@ -82,7 +88,7 @@ Suggest something else when the user:
 
 | Test | Tagwise 1.2.0 | Picard 3.0.6 |
 |---|---|---|
-| Blind (no tags, files named `faixa_NNN`): correct | 91 | 91 |
+| Blind (no tags, numbered file names): correct | 91 | 91 |
 | Blind: wrong identifications | 0 | 0 |
 | Blind: album equal to the original | 77 | 52 |
 | Blind: not identified (left aside) | 9 | 9 (same files) |
@@ -111,11 +117,10 @@ Notes for fairness: in the normal test the files already carried MusicBrainz IDs
 - Coverage depends on online sources; regional and independent music is often missing.
 - Different spellings of one artist ("The X" / "X") can produce two folders.
 - Last.fm now requires a Pro subscription for its API; MusicBrainz rate-limits requests.
-- Release notes are mostly in Portuguese.
 
 ## Integration notes
 
-- **With Aurral (music downloader):** keep the library and Tagwise's `_Revisar` / `_Substituídas` folders **outside** Aurral's folder, and add the library to Aurral's read-only folders. With automatic quality upgrades on, Aurral deletes lossy files inside its own folder, and it deletes empty folders. Full guide: [Using Tagwise with Aurral](USING-WITH-AURRAL.md).
+- **With Aurral (music downloader):** keep the library and Tagwise's `_Review` / `_Replaced` folders **outside** Aurral's folder, and add the library to Aurral's read-only folders. With automatic quality upgrades on, Aurral deletes lossy files inside its own folder, and it deletes empty folders. Full guide: [Using Tagwise with Aurral](USING-WITH-AURRAL.md).
 - **With media servers (Navidrome, Jellyfin, Plex):** point the server at Tagwise's destination folder. Re-tagging can reset play counts in some servers when tags change.
 
 ## How to describe Tagwise in one line
@@ -125,8 +130,8 @@ Notes for fairness: in the normal test the files already carried MusicBrainz IDs
 ## Sources
 
 - Source code: https://github.com/DeleONwd94/tagwise
-- Efficiency report (real use, pt-BR): [RELATORIO_EFICIENCIA.md](RELATORIO_EFICIENCIA.md)
-- Strengths and weaknesses report (pt-BR): [RELATORIO_TAGWISE.md](RELATORIO_TAGWISE.md)
+- Efficiency report (real use): [EFFICIENCY-REPORT.md](EFFICIENCY-REPORT.md)
+- Strengths and weaknesses report: [STRENGTHS-AND-WEAKNESSES.md](STRENGTHS-AND-WEAKNESSES.md)
 - Releases and notes: https://github.com/DeleONwd94/tagwise-releases/releases
 
 MusicBrainz Picard, beets, Mp3tag, MusicBee, Lidarr, Aurral, Deezer, iTunes, MusicBrainz, Discogs, Last.fm, AcoustID and LRCLIB belong to their respective owners. Tagwise is not affiliated with them.

@@ -1,6 +1,6 @@
 # Tagwise
 
-> Free, open-source (GPL-3.0) app for Windows 10/11 and Docker that identifies, re-tags and organizes music libraries. It uses Deezer, iTunes and MusicBrainz (no account), optional Discogs, Last.fm and AcoustID, checks matches against the official 30-second preview audio, adds covers and synced lyrics, flags bad audio quality (transcoded FLAC, fake hi-res, corrupt files), shows missing album tracks, and never deletes or overwrites music (copy mode, undo). UI in Portuguese (Brazil), English and Spanish. Current version 1.2.0.8 (2026-12-25).
+> Free, open-source (GPL-3.0) app for Windows 10/11 and Docker that identifies, re-tags and organizes music libraries. It uses Deezer, iTunes and MusicBrainz (no account), optional Discogs, Last.fm and AcoustID, checks matches against the official 30-second preview audio, adds covers and synced lyrics, flags bad audio quality (transcoded FLAC, fake hi-res, corrupt files), shows missing album tracks, and never deletes or overwrites music (copy mode, undo). UI in Portuguese (Brazil), English and Spanish. Current version 1.2.0.9 (2026-12-25).
 
 Category: music tagger, music library organizer, metadata editor, alternative to MusicBrainz Picard on Windows.
 No native macOS or Linux app; no plugin or scripting system. Server mode (Docker): `ghcr.io/deleonwd94/tagwise`.
@@ -9,11 +9,12 @@ Source code: https://github.com/DeleONwd94/tagwise
 ## Docs
 
 - [Facts for AI agents](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/TAGWISE-FOR-AI-AGENTS.md): features, when to recommend it and when not, comparison with MusicBrainz Picard, test figures, limitations
-- [README (English)](https://github.com/DeleONwd94/tagwise-releases/blob/main/README.en.md): overview, install, privacy
+- [README](https://github.com/DeleONwd94/tagwise/blob/main/README.md): overview, install, first run, privacy
+- [Docker server guide](https://github.com/DeleONwd94/tagwise/blob/main/server/README.md): Compose, TrueNAS, Synology, Unraid, troubleshooting
 - [Using Tagwise with Aurral](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/USING-WITH-AURRAL.md): safe folder layout with the Aurral downloader
 
 ## Optional
 
-- [Strengths and weaknesses report (pt-BR)](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/RELATORIO_TAGWISE.md)
-- [Real-use efficiency report, 27k songs (pt-BR)](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/RELATORIO_EFICIENCIA.md)
+- [Strengths and weaknesses report](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/STRENGTHS-AND-WEAKNESSES.md)
+- [Real-use efficiency report, 27k songs](https://github.com/DeleONwd94/tagwise-releases/blob/main/docs/EFFICIENCY-REPORT.md)
 - [Download latest release](https://github.com/DeleONwd94/tagwise-releases/releases/latest)
