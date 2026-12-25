@@ -2,7 +2,7 @@
 
 [Aurral](https://docs.aurral.org/) downloads music (Soulseek, YouTube, torrents) and Tagwise identifies, fixes and organizes it. They work well together: Aurral brings the songs in, and Tagwise puts them in your library with the right name, tags, cover and lyrics. **We recommend the combination**, but only with the setup below. Without it, Aurral can delete files that Tagwise set aside.
 
-Tested with Aurral 3.5.x and Tagwise 1.2.0.7. Folder names are the ones Tagwise 1.2.0.9 creates in English. Installations that already have `_Revisar` and `_Substituídas` keep using them.
+Tested with Aurral 3.5.x and Tagwise 1.2.0.7. Folder names are the ones Tagwise 1.2.0.9 creates in English. Older installations keep the folder names they already have.
 
 ## Why it needs care
 
