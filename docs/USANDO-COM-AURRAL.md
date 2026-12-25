@@ -59,7 +59,7 @@ Biblioteca/          ← destino do Tagwise, FORA do Aurral
 ## Versão Windows ou modo servidor
 
 - **Windows:** a organização é feita quando você pede. Escolha a `_MOVER` (pode ser uma pasta de rede) como origem e a biblioteca como destino. Valem as mesmas regras: biblioteca e pastas de revisão fora do Aurral.
-- **Modo servidor (Docker):** tem a organização automática, que vigia a `_MOVER` sozinha, e a configuração "Pasta para revisar e substituídas". Ainda não há imagem pública do modo servidor; por enquanto, só a versão Windows está para download.
+- **Modo servidor (Docker):** tem a organização automática, que vigia a `_MOVER` sozinha, e a configuração "Pasta para revisar e substituídas". Veja o [guia do servidor](https://github.com/DeleONwd94/tagwise/blob/main/server/README.md).
 
 ## Se algo sumiu
 

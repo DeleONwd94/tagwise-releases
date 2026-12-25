@@ -2,7 +2,8 @@
 <p align="center"><img src="docs/icon.png" width="88" alt="Tagwise icon"></p>
 <h1 align="center">Tagwise</h1>
 <p align="center">Music library organizer for Windows.<br>
-Identifies your songs, fixes their information and organizes your folders, always with your approval.</p>
+Identifies your songs, fixes their information and organizes your folders, always with your approval.<br>
+<a href="https://github.com/DeleONwd94/tagwise/blob/main/README.en.md">Open source (GPL-3.0)</a> · <a href="https://github.com/DeleONwd94/tagwise/blob/main/README.en.md#docker-nas-or-server">Docker version for NAS</a></p>
 
 <p align="center">
 <a href="https://github.com/DeleONwd94/tagwise-releases/releases/latest"><img src="https://img.shields.io/github/v/release/DeleONwd94/tagwise-releases?label=version&color=2dd4bf" alt="Latest version"></a>
@@ -91,6 +92,6 @@ The [efficiency report](docs/RELATORIO_EFICIENCIA.md) (in Portuguese) shows the 
 
 ## Problems and suggestions
 
-Open an [issue](https://github.com/DeleONwd94/tagwise-releases/issues) with your Tagwise version and what happened.
+Open an [issue](https://github.com/DeleONwd94/tagwise/issues) with your Tagwise version and what happened.
 
 <sub>Deezer, iTunes, MusicBrainz, Discogs, Last.fm, AcoustID and LRCLIB belong to their respective owners. Tagwise is not affiliated with these services.</sub>

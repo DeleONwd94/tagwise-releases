@@ -4,7 +4,7 @@ Uma avaliação honesta do Tagwise na versão 1.2.0.7 (dezembro de 2026), com n�
 
 ## Em uma frase
 
-O Tagwise é um organizador de músicas para Windows que **identifica, corrige e organiza** uma coleção inteira com pouca intervenção, **sem nunca apagar uma música**, e que acerta muito quando as músicas estão nas fontes online. Ele ainda é novo: só roda no Windows, não tem assinatura digital e depende das fontes online para músicas raras.
+O Tagwise é um organizador de músicas para Windows que **identifica, corrige e organiza** uma coleção inteira com pouca intervenção, **sem nunca apagar uma música**, e que acerta muito quando as músicas estão nas fontes online. Ele ainda é novo: o aplicativo só roda no Windows, não tem assinatura digital e depende das fontes online para músicas raras.
 
 ## Pontos fortes
 
@@ -41,15 +41,16 @@ O Tagwise é um organizador de músicas para Windows que **identifica, corrige e
 - Funciona sem cadastro (Deezer, iTunes e MusicBrainz). Discogs, Last.fm e AcoustID são opcionais.
 - Funciona com pastas de rede (NAS) e diminui o ritmo quando o computador está ocupado.
 
-### 5. Privado
+### 5. Privado e aberto
+- Código aberto sob a licença GPL-3.0: [github.com/DeleONwd94/tagwise](https://github.com/DeleONwd94/tagwise).
 - Sem telemetria. Suas músicas não saem do computador; só artista, título, álbum e, se você quiser, a impressão digital do áudio vão para as fontes.
 
 ## Pontos fracos
 
-- **Só Windows.** Não há versão para macOS nem Linux. O Picard roda nos três.
+- **Aplicativo só para Windows.** No macOS e no Linux, só pelo modo servidor (Docker), no navegador. O Picard roda nos três.
 - **Instalador sem assinatura digital.** O Windows mostra um aviso na primeira vez.
-- **Código fechado.** O download é gratuito, mas o código não é público, e não há plugins nem scripts como no Picard.
-- **Modo servidor ainda não publicado.** A organização automática de uma pasta (útil com apps de download, como o Aurral) existe no modo servidor (Docker), que ainda não tem imagem pública.
+- **Sem plugins nem scripts**, como os do Picard.
+- **Organização automática só no modo servidor.** Vigiar uma pasta (útil com apps de download, como o Aurral) exige a versão Docker, cuja imagem pública é recente.
 - **Depende das fontes online.** Músicas regionais, independentes ou pouco divulgadas podem não estar no Deezer, no MusicBrainz nem no AcoustID. Nesses casos ficam para você revisar.
 - **Mais lento que o Picard às cegas** (3 min 40 s contra 2 min 49 s em 100 músicas), porque confere mais coisas.
 - **Grafias diferentes do mesmo artista** ("Black Eyed Peas" e "The Black Eyed Peas") ainda podem virar duas pastas.
@@ -59,7 +60,7 @@ O Tagwise é um organizador de músicas para Windows que **identifica, corrige e
 
 ## O que pode melhorar
 
-1. Versões para macOS e Linux, e uma imagem Docker pública do modo servidor.
+1. Aplicativo para macOS e Linux.
 2. Assinatura digital do instalador.
 3. Juntar grafias do mesmo artista ("The X" / "X", nomes estilizados).
 4. Mais fontes de letras e de álbuns regionais ou deluxe.
@@ -71,14 +72,14 @@ O Tagwise é um organizador de músicas para Windows que **identifica, corrige e
 
 | Bom para | Talvez não seja para |
 |---|---|
-| Quem tem uma coleção grande e bagunçada e quer resolver tudo de uma vez | Quem usa macOS ou Linux |
+| Quem tem uma coleção grande e bagunçada e quer resolver tudo de uma vez | Quem usa macOS ou Linux e não quer usar Docker |
 | Quem quer capas, letras e alerta de qualidade junto com as tags | Quem quer controle fino com scripts e plugins (o Picard é melhor nisso) |
-| Quem baixa músicas com frequência e quer uma pasta de entrada organizada | Quem precisa de código aberto |
+| Quem baixa músicas com frequência e quer uma pasta de entrada organizada | Quem precisa de plugins |
 | Quem tem medo de perder arquivos: nada é apagado e tudo pode ser desfeito | Quem tem uma coleção quase toda de música rara ou independente |
 
 ## Conclusão
 
-Para uma coleção comum, com músicas que existem nas lojas e serviços de streaming, o Tagwise é hoje **um dos jeitos mais completos e seguros de deixar tudo certo no Windows**. No teste às cegas, empatou com o Picard em acertos, acertou mais álbuns e não errou nenhuma identificação. Os pontos fracos são de alcance (só Windows, modo servidor não publicado, código fechado), não de qualidade do resultado.
+Para uma coleção comum, com músicas que existem nas lojas e serviços de streaming, o Tagwise é hoje **um dos jeitos mais completos e seguros de deixar tudo certo no Windows**. No teste às cegas, empatou com o Picard em acertos, acertou mais álbuns e não errou nenhuma identificação. Os pontos fracos são de alcance (aplicativo só para Windows, sem plugins, instalador sem assinatura), não de qualidade do resultado.
 
 **Como foi medido:** uso real com números do banco local do app (sem telemetria); comparativo com 100 músicas (15 em português e 85 em inglês) rodadas nos dois apps com o mesmo AcoustID; rodadas de organização automática em dezembro de 2026. Nenhum dado pessoal foi incluído.
 
