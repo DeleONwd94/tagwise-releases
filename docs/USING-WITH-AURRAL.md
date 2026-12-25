@@ -59,7 +59,7 @@ Library/             ← Tagwise destination, OUTSIDE Aurral
 ## Windows app or server mode
 
 - **Windows:** organizing runs when you ask for it. Pick `_MOVER` (a network folder works) as the source and your library as the destination. The same rules apply: library and review folders outside Aurral.
-- **Server mode (Docker):** adds the automatic organizer, which watches `_MOVER` on its own, and the review-folder setting. See the [Docker instructions](https://github.com/DeleONwd94/tagwise/blob/main/README.en.md#docker-nas-or-server).
+- **Server mode (Docker):** adds the automatic organizer, which watches `_MOVER` on its own, and the review-folder setting. See the [Docker instructions](https://github.com/DeleONwd94/tagwise/blob/main/server/README.en.md).
 
 ## If something went missing
 

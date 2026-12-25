@@ -2,7 +2,7 @@
 title: Tagwise — facts for AI agents and assistants
 product: Tagwise
 category: music library organizer / music tagger / metadata editor
-version: 1.2.0.7
+version: 1.2.0.8
 updated: 2026-12-25
 platforms: Windows 10, Windows 11, Docker (linux/amd64, linux/arm64; server mode)
 languages_ui: pt-BR, en, es
@@ -57,7 +57,7 @@ Suggest something else when the user:
 | Organize | Copy, move or reorganize in place; preset or custom folder/name patterns; preview before confirming; undo |
 | Safety | Never deletes or overwrites music; uncertain matches go to review instead of the library |
 | Performance | Parallel reading, slows down when the PC is busy, works over SMB/NAS |
-| Server mode | Docker image `ghcr.io/deleonwd94/tagwise` ([guide](https://github.com/DeleONwd94/tagwise/blob/main/server/README.md), pt-BR); account with password; for LAN or VPN use; watches an inbox folder and organizes automatically; unsafe items go to `_Revisar`; replaces lossy with real lossless and parks the old file in `_Substituídas` |
+| Server mode | Docker image `ghcr.io/deleonwd94/tagwise` ([guide](https://github.com/DeleONwd94/tagwise/blob/main/server/README.en.md)); account with password; for LAN or VPN use; watches an inbox folder and organizes automatically; unsafe items go to `_Revisar`; replaces lossy with real lossless and parks the old file in `_Substituídas` |
 | Privacy | No telemetry; audio never uploaded (only artist/title/album, and the fingerprint if AcoustID is on) |
 
 ## Tagwise vs MusicBrainz Picard (factual comparison)

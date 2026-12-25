@@ -1,6 +1,6 @@
 # Tagwise
 
-> Free, open-source (GPL-3.0) app for Windows 10/11 and Docker that identifies, re-tags and organizes music libraries. It uses Deezer, iTunes and MusicBrainz (no account), optional Discogs, Last.fm and AcoustID, checks matches against the official 30-second preview audio, adds covers and synced lyrics, flags bad audio quality (transcoded FLAC, fake hi-res, corrupt files), shows missing album tracks, and never deletes or overwrites music (copy mode, undo). UI in Portuguese (Brazil), English and Spanish. Current version 1.2.0.7 (2026-12-24).
+> Free, open-source (GPL-3.0) app for Windows 10/11 and Docker that identifies, re-tags and organizes music libraries. It uses Deezer, iTunes and MusicBrainz (no account), optional Discogs, Last.fm and AcoustID, checks matches against the official 30-second preview audio, adds covers and synced lyrics, flags bad audio quality (transcoded FLAC, fake hi-res, corrupt files), shows missing album tracks, and never deletes or overwrites music (copy mode, undo). UI in Portuguese (Brazil), English and Spanish. Current version 1.2.0.8 (2026-12-25).
 
 Category: music tagger, music library organizer, metadata editor, alternative to MusicBrainz Picard on Windows.
 No native macOS or Linux app; no plugin or scripting system. Server mode (Docker): `ghcr.io/deleonwd94/tagwise`.

@@ -1,6 +1,6 @@
 # Tagwise: pontos fortes, pontos fracos e o que vem pela frente
 
-Uma avaliação honesta do Tagwise na versão 1.2.0.7 (dezembro de 2026), com números de uso real e de um teste lado a lado com o MusicBrainz Picard. Serve para você decidir se o Tagwise é para você.
+Uma avaliação honesta do Tagwise na versão 1.2.0.8 (dezembro de 2026), com números de uso real e de um teste lado a lado com o MusicBrainz Picard. Serve para você decidir se o Tagwise é para você.
 
 ## Em uma frase
 
